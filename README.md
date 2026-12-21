@@ -167,6 +167,7 @@
 
 ## 🧪 Projetos práticos e desafios
 
+- [GoodDeal](https://delta-qa.com/playground/pt/) — loja fictícia de roupas esportivas, gratuita e em português, para praticar automação de ponta a ponta (tamanho obrigatório, cupom, cartões de teste aceito e recusado), com testes de exemplo em 6 linguagens.
 - [The Internet (Herokuapp)](https://the-internet.herokuapp.com/) — site clássico mantido para praticar automação: formulários, alertas, iframes, drag-and-drop e mais.
 - [Automation Exercise](https://automationexercise.com/) — e-commerce fictício feito especificamente para praticar automação de testes web e de API.
 - [Sauce Demo](https://www.saucedemo.com/) — loja fictícia da Sauce Labs para praticar login, carrinho e checkout em testes automatizados.
